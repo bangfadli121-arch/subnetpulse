@@ -76,8 +76,10 @@ it. That's the monitoring layer Track 2 asks for, running today."
 ## Submit checklist
 
 - [ ] Fadli: HackQuest account (free) + join Bittensor hackathon.
-- [ ] Push repo public to GitHub bangfadli121-arch (needs fadli auth);
-      confirm README renders, no secrets, LICENSE (MIT) added.
+- [x] Push repo public to GitHub — done 13 Dec 2026:
+      https://github.com/bangfadli121-arch/subnetpulse (public, MIT,
+      README verified rendering, sentinel-secrets scan clean, tests
+      12/12 PASS).
 - [ ] Refresh live numbers in overview + README on submit day
       (`scan`, `risk`); re-run tests (12/12).
 - [x] Record demo video per script above — done 12 Dec 2026:
